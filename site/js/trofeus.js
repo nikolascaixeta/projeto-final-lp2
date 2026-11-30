@@ -99,6 +99,16 @@ const resultados = {
         ['Max Verstappen', '+14.602s'],
         ['Isack Hadjar', '+24.485s']
     ],
+    lasvegas: [
+        ['Max Verstappen', '1:27:39.624'],
+        ['Lando Norris', '+0.639s'],
+        ['Oscar Piastri', '+1.529s']
+    ],
+    catar: [
+        ['Kimi Antonelli', '1:23:58.209'],
+        ['George Russell', '+31.476s'],
+        ['Oscar Piastri', '+33.017s']
+    ]
     
 };
 

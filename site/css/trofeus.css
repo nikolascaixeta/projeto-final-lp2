@@ -449,6 +449,28 @@ main{
   background-size: cover;
   border-radius: 8%;
 }
+.trofeu-lasvegas{
+    margin-top: 24px;
+    border: var(--dourado) 2px solid;
+  width: 160px;
+  height: 200px;
+  background: url(../assets/img/Img-paginas-secundarias/trofeus/trofeus-lasvesgas.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 8%;
+}
+.trofeu-catar{
+    margin-top: 24px;
+    border: var(--dourado) 2px solid;
+  width: 160px;
+  height: 200px;
+  background: url(../assets/img/Img-paginas-secundarias/trofeus/trofeus-catar.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 8%;
+}
 .piloto{
     display: flex;
     flex-direction: row;
